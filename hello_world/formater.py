@@ -30,7 +30,7 @@ def plain_text(msg, imie):
 
 
 def plain_text_upper_case(msg, imie):
-    return plain_text(msg.lower(), imie.lower())
+    return plain_text(msg.upper(), imie.upper())
 
 
 def plain_text_lower_case(msg, imie):
